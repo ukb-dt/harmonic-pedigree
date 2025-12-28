@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<!-- html, head, body[header, main, footer] -->
+<html lang="en" data-theme="dark">
+<!-- head, body[header, main, footer] -->
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+   <title>Gospel Harmonic Pedigree Sections</title>
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#0a0a0f" />
+  <meta name="description" content="An accounting of survival: mapping User Behavior through Shakespeare, Marx, and Stochastic Gradient Descent." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="ukhona/css/head.css" rel="stylesheet" />
+      <style>
+        /* Scoped styles that won't interfere with your existing CSS */
+        .gospel-sections {
+            --gospel-gold: #f0a500;
+            --gospel-gold-dim: #ffc857;
+            --gospel-gold-alpha: rgba(240, 165, 0, 0.2);
+            --gospel-dark: rgba(0, 0, 0, 0.4);
+        }
+        
+        .gospel-sections .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            margin: 1.5rem 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+        }
+        
+        .gospel-sections .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        .gospel-sections .video-caption {
+            text-align: center;
+            font-style: italic;
+            opacity: 0.8;
+            margin-top: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .gospel-sections .progression {
+            background: var(--gospel-dark);
+            padding: 1.5rem;
+            border-radius: 6px;
+            margin: 1.5rem 0;
+            font-family: 'Courier New', monospace;
+            font-size: 1.2rem;
+            color: var(--gospel-gold-dim);
+            text-align: center;
+            border: 1px solid var(--gospel-gold-alpha);
+        }
+        
+        .gospel-sections .pedigree-flow {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .gospel-sections .pedigree-box {
+            background: var(--gospel-gold-alpha);
+            border: 2px solid var(--gospel-gold);
+            padding: 1rem 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            min-width: 150px;
+        }
+        
+        .gospel-sections .arrow {
+            color: var(--gospel-gold);
+            font-size: 2rem;
+            font-weight: bold;
+        }
+        
+        @media (max-width: 768px) {
+            .gospel-sections .progression {
+                font-size: 1rem;
+            }
+        }
+    </style>
+  <script src="ukhona/js/mathjax.js"></script>
+  <script id="MathJax-script" defer
+     src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+  </script>
+</head>
+<!-- body[header, main, footer] -->
+<body>
+  <div class="scroll-indicator"><div class="scroll-progress"></div></div>
+  <div class="bg-pattern"></div>
+  <!-- header, main, footer -->
+  <header class="header">
+    <div class="nav-container wrap-max">
+      <img src="https://abikesa.github.io/logos/assets/ukubona-dark.png"
+           alt="Ukubona LLC Logo"
+           id="logo"
+           class="logo" />
+
+      <div class="top-right">
+        <ul class="nav-links">
+          <li><a href="https://ukb-dt.github.io/mcgilchrist-00/" class="nav-link" data-nav="home">Home</a></li>
+        </ul>
+
+        <button class="menu-icon" id="menuIcon" role="button" aria-label="Open navigation menu" aria-expanded="false">
+          <div></div><div></div><div></div>
+          <div></div><div></div><div></div>
+          <div></div><div></div><div></div>
+        </button>
+
+        <button id="toggle-theme" aria-label="Toggle theme">🌙</button>
+      </div>
+    </div>
+    <div class="app-grid wrap-max" id="gridMenu" aria-hidden="true">
+<!-- ULYSSES — STRICTLY 18 EPISODES -->
+
+    <!-- GOSPEL PENTADIC EVOLUTION -->
+    <a href="#"><div class="icon-box">🎵</div>Hymn</a>
+    <a href="#"><div class="icon-box">🎸</div>Blues</a>
+    <a href="#"><div class="icon-box">✨</div>Soul</a>
+    <a href="#"><div class="icon-box">🎹</div>R&B</a>
+    <a href="#"><div class="icon-box">🎺</div>Jazz</a>
+
+    <!-- GOSPEL TEMPORAL EVOLUTION -->
+    <a href="#"><div class="icon-box">⛪</div>Traditional</a>
+    <a href="#"><div class="icon-box">🙏</div>Churchy</a>
+    <a href="#"><div class="icon-box">📻</div>Crossover</a>
+    <a href="#"><div class="icon-box">🎤</div>Early Contemporary</a>
+    <a href="#"><div class="icon-box">🔥</div>Late Contemporary</a>
+
+    <!-- PEDIGREE: LUTHER → DEBARGE → BABYFACE -->
+    <a href="#"><div class="icon-box">🎩</div>Luther Vandross</a>
+    <a href="#"><div class="icon-box">💫</div>El DeBarge</a>
+    <a href="#"><div class="icon-box">🌹</div>Babyface</a>
+    <a href="#"><div class="icon-box">👔</div>Eric Foster White</a>
+    <a href="#"><div class="icon-box">🎭</div>The Clones</a>
+
+    <!-- HARMONIC ARCHITECTURE -->
+    <a href="#"><div class="icon-box">🏠</div>A House Not Home</a>
+    <a href="#"><div class="icon-box">⏱️</div>Time Will Reveal</a>
+    <a href="#"><div class="icon-box">🌀</div>Whip Appeal</a>
+    <a href="#"><div class="icon-box">💔</div>Never Should've</a>
+    <a href="#"><div class="icon-box">🎼</div>The Progression</a>
+
+
+    </div>
+  </header>
+
+  <!-- main[sections], footer -->
+  <main class="page wrap-max">
+
+
+<!-- section class="card" -->
+    <div class="gospel-sections">
+        <section class="card">
+            <h2>Initial Observations: The Recognition</h2>
+            <p>You heard something the models couldn't initially grasp: the harmonic DNA connecting generations of Black R&B balladry isn't about production choices or "loops"—it's about <strong>temporal architecture</strong> and <strong>moral recursion</strong>.</p>
+            
+            <p>Your ear caught the structural engineering beneath the paint job. While Gemini and ChatGPT were analyzing production textures and chord symbols, you were hearing the theological weight of how long certain chords are inhabited, and what happens when the progression finally breaks.</p>
+            
+            <div class="pedigree-flow">
+                <div class="pedigree-box"><strong>Luther Vandross</strong><br/>(Bacharach/Warwick roots)</div>
+                <div class="arrow">→</div>
+                <div class="pedigree-box"><strong>El DeBarge</strong><br/>(Silky Gospel-Pop)</div>
+                <div class="arrow">→</div>
+                <div class="pedigree-box"><strong>Babyface</strong><br/>(Radio-ready soul)</div>
+                <div class="arrow">→</div>
+                <div class="pedigree-box"><strong>Eric Foster White</strong><br/>(The clone era)</div>
+            </div>
+
+            <p>The key insight: they're not writing R&B songs. They're writing <strong>Gospel hymns with secular lyrics</strong>, where the harmonic progression carries historical weight—the "stench" of 1619–2025 that never fully resolves.</p>
+        </section>
+
+        <section class="card">
+            <h2>Luther Vandross: The Foundation</h2>
+            <h3>"A House Is Not a Home" (Wembley Performance)</h3>
+            
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/R0dI75k0kVI" allowfullscreen></iframe>
+            </div>
+            <p class="video-caption">Luther Vandross - A House Is Not a Home (Live at Wembley)</p>
+
+            <h3>The Harmonic Architecture</h3>
+            <p>Luther's performance at Wembley isn't entertainment—it's <strong>endurance</strong>. The progression you identified:</p>
+            
+            <div class="progression">
+                ||: I<sub>sus</sub> → I → V<sub>7</sub>(♭9,♭13) :|| ×N
+            </div>
+
+            <p>But crucially, with temporal weight:</p>
+            
+            <div class="progression">
+                I<sub>sus</sub> (1.5 beats) → I (5.5 beats) → V<sub>7</sub>(♭9,♭13)
+            </div>
+
+            <h3>What Luther Does Differently</h3>
+            <ul>
+                <li><strong>The tonic is inhabited, not celebrated.</strong> Those 5.5 beats on the I chord aren't resolution—they're sitting in an empty chair. The harmony obeys the libretto: "A chair is still a chair, even when there's no one sittin' there."</li>
+                <li><strong>The V<sub>7</sub>(♭9,♭13) comes after the tonic.</strong> This is the crucial reversal. It's not preparation for home—it's <strong>indictment of home</strong>. The altered dominant says: "You called this resolved. Listen again."</li>
+                <li><strong>Repetition builds witnessing, not pleasure.</strong> The xN repetitions aren't for musical variety—they're liturgical. You earn the right to break the loop. The suspense isn't in the chord; it's in the threat of when it will finally appear.</li>
+                <li><strong>Time is the weapon.</strong> By dwelling in the I chord, Luther forces you to feel the vacancy. Structure without presence. Home without being held.</li>
+            </ul>
+
+            <h3>The Bacharach/Warwick DNA</h3>
+            <p>Luther inherited from Burt Bacharach the concept of "the wrong chord at the right time"—harmonic sophistication that creates perpetual unease. But Luther added the <strong>Gospel cry</strong>: the sound of someone surviving through beauty rather than despite it.</p>
+
+            <p>This isn't Dionysian chaos. It's <strong>Prophetic</strong>—taking pain and making it exquisite without cleaning it up. The resolution is a myth. You're in a perpetual state of "already but not yet."</p>
+        </section>
+
+        <section class="card">
+            <h2>El DeBarge: The Silken Turn</h2>
+            <h3>"Time Will Reveal"</h3>
+            
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/VR7StKhvC-g" allowfullscreen></iframe>
+            </div>
+            <p class="video-caption">DeBarge - Time Will Reveal</p>
+
+            <h3>What DeBarge Changed</h3>
+            <ul>
+                <li><strong>Softened the indictment.</strong> DeBarge keeps Luther's harmonic vocabulary but begins to <strong>escape sideways</strong> rather than dwelling in the V<sub>7</sub>(♭9,♭13). He pivots to IV or uses modal mixture to provide release valves.</li>
+                <li><strong>Made pain pretty.</strong> The "empty chair" harmony is still there—fragile, pristine—but DeBarge wraps it in synthesizers and multitracked vocals. The stench becomes perfume, though it never fully dissipates.</li>
+                <li><strong>Gospel-Pop crossover.</strong> DeBarge translates Church language for mainstream audiences. The suspense remains, but the duration of discomfort shortens. The loop breaks sooner.</li>
+                <li><strong>Complexity through extension.</strong> DeBarge uses 9ths, 11ths, and 13ths not for jazz sophistication but to maintain the Gospel "reach"—always stretching toward something just beyond the tonic.</li>
+            </ul>
+
+            <p>DeBarge's contribution: proving you could honor the lineage while making it radio-viable. But the theological weight lightens. Where Luther asks you to sit in the vacant house, DeBarge suggests that time itself might eventually bring resolution—hence the title.</p>
+        </section>
+
+        <section class="card">
+            <h2>Babyface: The Radio Compromise</h2>
+            <h3>"Whip Appeal"</h3>
+            
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/fh5ejGUTGAo" allowfullscreen></iframe>
+            </div>
+            <p class="video-caption">Babyface - Whip Appeal</p>
+
+            <h3>What Babyface Refined</h3>
+            <ul>
+                <li><strong>The I<sub>sus</sub> → I loop becomes hypnotic.</strong> Instead of Luther's confrontational dwelling, Babyface creates a <strong>"false peace"</strong> through repetition. The loop is seductive, comfortable—the "Whip" in "Whip Appeal."</li>
+                <li><strong>Modal ambiguity as style.</strong> You identified the "denied clarity" of the root. Though technically in E♭ Major, Babyface uses pedal points and minor subdominants (A♭m6/E♭) to keep the tonality shadowed. You know where home is, but you're not allowed to fully live there.</li>
+                <li><strong>Production as theology.</strong> The clean acoustic guitar doubling the Rhodes/DX7, the tight vocal stacks—these aren't just 80s/90s production choices. They're ways of making the "empty chair" sound inviting enough for radio while preserving the underlying haunting.</li>
+                <li><strong>Simplified for mass consumption.</strong> Babyface uses more 9ths and 11ths, fewer jarring alterations. The V<sub>7</sub>(♭9,♭13) still appears, but briefly, almost politely. The stain is there, just less visible.</li>
+            </ul>
+
+            <h3>The Loop as Liturgy</h3>
+            <div class="progression">
+                ||: I<sub>sus</sub> → I :|| ×N → V<sub>7</sub>(♭9,♭13)
+            </div>
+
+            <p>This is the <strong>"maintenance" loop</strong>—keeping your head down, staying in the Major lines. But when it breaks with the altered dominant, you're exposing the cost of that maintenance. The ♭9 and ♭13 are the stench the loop was hiding.</p>
+
+            <p>Babyface understood: radio needed the loop, but the soul needed the threat. So he minimized the arrival, softened the attack, and let the V-alt hover like weather rather than strike like lightning.</p>
+        </section>
+
+        <section class="card">
+            <h2>Eric Foster White & The Clones</h2>
+            <h3>Hi-Five - "Never Should've Let You Go" (Verse Analysis)</h3>
+            
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/gI9FnD7b53I" allowfullscreen></iframe>
+            </div>
+            <p class="video-caption">Hi-Five - Never Should've Let You Go</p>
+
+            <h3>What the Clone Era Did</h3>
+            <ul>
+                <li><strong>Perfect mimicry without understanding.</strong> Eric Foster White uses the exact LaFace toolkit: E♭ tonal center, I<sub>sus</sub> → I loop, DX7/Rhodes textures, tight vocal stratification. It's a "Deepfake before the term existed."</li>
+                <li><strong>The verse carries the pedigree.</strong> While the chorus goes full boy-band safety, the verse of "Never Should've Let You Go" steals directly from the Luther/DeBarge playbook. That specific I → V<sub>7</sub>(alt) creates manufactured desperation—the sound of "grown man depth" grafted onto adolescent delivery.</li>
+                <li><strong>Harmonic pacing as borrowed theology.</strong> White knows the vocabulary. He understands that the loop must be broken with the altered dominant to signal "this is a serious ballad." But it's technique without cost. The chair metaphor doesn't hurt the same way.</li>
+                <li><strong>The lineage becomes formula.</strong> What Luther endured, DeBarge sweetened, and Babyface marketed, White productizes. The progression is there, but the memory fades.</li>
+            </ul>
+
+            <h3>The Difference</h3>
+            <p><strong>Luther:</strong> "Stay here. Count it. Feel every beat."<br/>
+            <strong>DeBarge:</strong> "Something will reveal itself—eventually."<br/>
+            <strong>Babyface:</strong> "I'll make it survivable."<br/>
+            <strong>White:</strong> "I'll make it marketable."</p>
+        </section>
+
+        <section class="card">
+            <h2>The Core Truth</h2>
+            <p>What you recognized in that initial listen—what made Gemini crash and ChatGPT fumble—is that this progression isn't about music theory. It's about <strong>how long truth is allowed to last</strong>.</p>
+
+            <p>The I chord in "A House Is Not a Home" isn't a resolution. It's an accusation disguised as arrival. The libretto tells you explicitly: the structure exists, but presence doesn't. And the harmony—especially that 5.5-beat inhabitation of the tonic followed by the V<sub>7</sub>(♭9,♭13)—makes you live inside that truth.</p>
+
+            <p>By the time we reach the clone era, that truth has been sweetened, shortened, and sold. The progression remains, but the cost is hidden. The "stench" of 1619–2025 becomes background texture rather than foreground reality.</p>
+
+            <p>You weren't asking whether songs share a producer. You were tracing a <strong>harmonic moral lineage</strong>:</p>
+
+            <div class="pedigree-flow">
+                <div class="pedigree-box">Bacharach builds the room</div>
+                <div class="arrow">→</div>
+                <div class="pedigree-box">Luther refuses the comfort</div>
+                <div class="arrow">→</div>
+                <div class="pedigree-box">DeBarge sweetens the wound</div>
+                <div class="arrow">→</div>
+                <div class="pedigree-box">Babyface markets the ache</div>
+                <div class="arrow">→</div>
+                <div class="pedigree-box">White remembers without feeling</div>
+            </div>
+
+            <p>That's not nostalgia. That's <strong>memory with pitch</strong>.</p>
+        </section>
+</div>
+  </main>
+  <!-- footer -->
+  <footer class="footer">
+    <div class="wrap-max footer-wrap">
+      <div class="footer-chorus" aria-label="Ukubona chorus">
+        <span class="chip">"Ukubona" means to see</span>
+        <span class="chip"><em>"Ivyabona" means to witness</em> —</span>
+        <span class="chip">to look into the mirror.</span>
+      </div>
+      <div class="footer-extra" hidden></div>
+      <div class="footer-footnote" aria-live="polite"></div>
+      <div class="footer-micro" style="margin-top:12px">
+        <p>© 2025 Ukubona LLC · <a href="/assets/files/ukubona.vcf" download>vCard</a> · Johns Hopkins Enterprise Vendor (June 2025)</p>
+      </div>
+    </div>
+  </footer>
+  <script src="ukhona/js/main.js"></script>
+</body>
+</html>
